@@ -7123,12 +7123,12 @@ typedef unsigned int GLhandleARB;
         <enum value="0x9791" name="GL_CLIENT_POINTER_STREAM_DRAW_MESA" group="BufferUsageARB"/>
         <enum value="0x9792" name="GL_CLIENT_POINTER_STREAM_READ_MESA" group="BufferUsageARB"/>
         <enum value="0x9793" name="GL_CLIENT_POINTER_STREAM_COPY_MESA" group="BufferUsageARB"/>
-        <enum value="0x9794" name="GL_CLIENT_POINTER_STATIC_DRAW_MESA" group="BufferUsageARB"/>
-        <enum value="0x9795" name="GL_CLIENT_POINTER_STATIC_READ_MESA" group="BufferUsageARB"/>
-        <enum value="0x9796" name="GL_CLIENT_POINTER_STATIC_COPY_MESA" group="BufferUsageARB"/>
-        <enum value="0x9797" name="GL_CLIENT_POINTER_DYNAMIC_DRAW_MESA" group="BufferUsageARB"/>
-        <enum value="0x9798" name="GL_CLIENT_POINTER_DYNAMIC_READ_MESA" group="BufferUsageARB"/>
-        <enum value="0x9799" name="GL_CLIENT_POINTER_DYNAMIC_COPY_MESA" group="BufferUsageARB"/>
+        <enum value="0x9795" name="GL_CLIENT_POINTER_STATIC_DRAW_MESA" group="BufferUsageARB"/>
+        <enum value="0x9796" name="GL_CLIENT_POINTER_STATIC_READ_MESA" group="BufferUsageARB"/>
+        <enum value="0x9797" name="GL_CLIENT_POINTER_STATIC_COPY_MESA" group="BufferUsageARB"/>
+        <enum value="0x9799" name="GL_CLIENT_POINTER_DYNAMIC_DRAW_MESA" group="BufferUsageARB"/>
+        <enum value="0x979A" name="GL_CLIENT_POINTER_DYNAMIC_READ_MESA" group="BufferUsageARB"/>
+        <enum value="0x979B" name="GL_CLIENT_POINTER_DYNAMIC_COPY_MESA" group="BufferUsageARB"/>
     </enums>
 
 <!-- Enums reservable for future use. To reserve a new range, allocate one
