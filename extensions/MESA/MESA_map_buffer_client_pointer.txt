@@ -20,7 +20,7 @@ Status
 
 Version
 
-    Version 1, February, 2026
+    Version 3, December, 2026
 
 Number
 
@@ -82,12 +82,12 @@ New Tokens
         GL_CLIENT_POINTER_STREAM_DRAW_MESA         0x9791
         GL_CLIENT_POINTER_STREAM_READ_MESA         0x9792
         GL_CLIENT_POINTER_STREAM_COPY_MESA         0x9793
-        GL_CLIENT_POINTER_STATIC_DRAW_MESA         0x9794
-        GL_CLIENT_POINTER_STATIC_READ_MESA         0x9795
-        GL_CLIENT_POINTER_STATIC_COPY_MESA         0x9796
-        GL_CLIENT_POINTER_DYNAMIC_DRAW_MESA        0x9797
-        GL_CLIENT_POINTER_DYNAMIC_READ_MESA        0x9798
-        GL_CLIENT_POINTER_DYNAMIC_COPY_MESA        0x9799
+        GL_CLIENT_POINTER_STATIC_DRAW_MESA         0x9795
+        GL_CLIENT_POINTER_STATIC_READ_MESA         0x9796
+        GL_CLIENT_POINTER_STATIC_COPY_MESA         0x9797
+        GL_CLIENT_POINTER_DYNAMIC_DRAW_MESA        0x9799
+        GL_CLIENT_POINTER_DYNAMIC_READ_MESA        0x979A
+        GL_CLIENT_POINTER_DYNAMIC_COPY_MESA        0x979B
 
 
 Additions to Chapter 6 of the OpenGL Core Profile Specification, Version 4.6,
@@ -190,6 +190,9 @@ Errors
     previous range hasn't yet been consumed or released.
 
 Revision History
+
+    Version 3, 2026-12-26 (Derek Lesho)
+        - Update CLIENT_POINTER usage enum values to matching implicit ABI
 
     Version 2, 2026-7-28 (Derek Lesho)
         - CLIENT_POINTER_RELEASE_ALL_MESA flag
