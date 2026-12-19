@@ -107,6 +107,7 @@ be updated or removed over time:
 ** extensions/registry.py - combined extension registry for all APIs
 ** extensions/makeindex.py - create HTML extension indices from registry.py
 * index_{es,gl,sc}.php - Index files for the website, linking to specifications, headers, and extensions relevant to each API
+* meson.build - community-maintained Meson project for headers
 * specs - API and Shading Language Specifications for all APIs
 ** specs/es - OpenGL ES Specifications
 ** specs/gl - OpenGL Specifications
