@@ -197,7 +197,7 @@ Example Usage
        glBindBuffer(GL_EXTERNAL_VIRTUAL_MEMORY_BUFFER_AMD, buffer);
 
        void * memory = malloc(1024 * 1024 * 4);
-       glBufferData(GL_EXTERNAL_VIRTUAL_MEMORY_BUFFER_AMD, 1024 * 1024 * 4, GL_STREAM_COPY, memory);
+       glBufferData(GL_EXTERNAL_VIRTUAL_MEMORY_BUFFER_AMD, 1024 * 1024 * 4, memory, GL_STREAM_COPY);
 
        glBindBuffer(GL_EXTERNAL_VIRTUAL_MEMORY_BUFFER_AMD, 0);
        glBindBuffer(GL_PIXEL_PACK_BUFFER_AMD, buffer);
